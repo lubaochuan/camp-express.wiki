@@ -1,5 +1,4 @@
 # yarn
-## install yarn
 
 https://yarnpkg.com/en/docs/install
 
